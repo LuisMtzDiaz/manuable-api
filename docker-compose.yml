@@ -46,8 +46,8 @@ services:
       JWT_ACCESS_TOKEN_EXPIRE_MINUTES: 60
 
       ADMIN_NAME: ${ADMIN_NAME:-Administrador}
-      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@manuable.local}
-      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-Manuable123!}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@gmail.com}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-admin123}
 
       CORS_ORIGINS: http://localhost:4200
 

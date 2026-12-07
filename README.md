@@ -68,6 +68,15 @@ Durante el inicio del backend se realizan automáticamente:
 El usuario administrador se crea automáticamente durante
 la inicialización del backend.
 
+
+Credenciales predeterminadas:
+
+| Campo | Valor |
+|---|---|
+| Correo electrónico | admin@gmail.com |
+| Contraseña | admin123 |
+
+
 Las credenciales se configuran mediante las variables
 ADMIN_EMAIL y ADMIN_PASSWORD del archivo docker-compose.yml
 o mediante variables de entorno.
