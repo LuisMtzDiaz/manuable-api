@@ -1,0 +1,64 @@
+services:
+  postgres:
+    image: postgres:15
+    container_name: manuable-db
+
+    environment:
+      POSTGRES_DB: ${DB_NAME:-manuable}
+      POSTGRES_USER: ${DB_USER:-admin}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-manuable_demo123}
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+    ports:
+      - "5432:5432"
+
+    healthcheck:
+      test: ["CMD", "pg_isready", "-h", "127.0.0.1", "-U", "${DB_USER:-admin}", "-d", "${DB_NAME:-manuable}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+      start_period: 10s
+
+  api:
+    container_name: manuable-api
+
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    ports:
+      - "8000:8000"
+
+    volumes:
+      - .:/app
+
+    environment:
+      DB_HOST: postgres
+      DB_PORT: 5432
+      DB_NAME: ${DB_NAME:-manuable}
+      DB_USER: ${DB_USER:-admin}
+      DB_PASSWORD: ${DB_PASSWORD:-manuable_demo123}
+      DB_TEST_NAME: ${DB_TEST_NAME:-manuable_test}
+
+      JWT_SECRET_KEY: ${JWT_SECRET_KEY:-manuable-demo-secret-key-not-for-production-2026}
+      JWT_ACCESS_TOKEN_EXPIRE_MINUTES: 60
+
+      ADMIN_NAME: ${ADMIN_NAME:-Administrador}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-admin@manuable.local}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:-Manuable123!}
+
+      CORS_ORIGINS: http://localhost:4200
+
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+    command: >
+      sh -c "alembic upgrade head &&
+             python -m scripts.inicializar_datos &&
+             uvicorn main:app --host 0.0.0.0 --port 8000 --reload"
+
+volumes:
+  postgres_data:

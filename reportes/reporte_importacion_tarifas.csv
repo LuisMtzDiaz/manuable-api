@@ -1,0 +1,109 @@
+﻿numero_fila,estado,motivo,correcciones,paqueteria_original,zona_original,peso_min_original,peso_max_original,unidad_original,precio_original,dias_entrega_original,vigencia_desde_original,paqueteria_normalizado,zona_normalizado,peso_min_normalizado,peso_max_normalizado,precio_normalizado,dias_entrega_min_normalizado,dias_entrega_max_normalizado,vigencia_desde_normalizado,unidad_normalizada
+2,RECHAZADO,Días de entrega faltantes,,Estafeta  Mexicana,ZONA 3,20000,30000,g,1830.27,,,,,,,,,,,
+3,RECHAZADO,Fecha de vigencia faltante,,FEDEX,zona3,5000,10000,g,"$1,137.24",3-5,,,,,,,,,,
+4,RECHAZADO,Días de entrega faltantes,,ESTAFETA,Zona 3,10,20,kg,1267.11,,01/01/2026,,,,,,,,,
+5,RECHAZADO,Días de entrega faltantes,,Red Pack,4,10,20,,"1391,04",,2026-01-01,,,,,,,,,
+6,RECHAZADO,"Precio atípico: $42,237.00. Precio de referencia: $538.65",Formato de zona normalizado,Estafeta,ZONA 3,3,5,kg,42237.00,5,2026-01-01,Estafeta,3,3.000,5.000,42237.00,5,5,2026-01-01,kg
+7,RECHAZADO,Fecha de vigencia faltante,,REDPACK,zona2,3000,5000,g,"311,04",5 días,,,,,,,,,,
+8,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Unidad de peso inferida según el rango; Formato de precio normalizado,DHL ,zona3,20,30,,"2616,12",3,2026-01-01,DHL,3,20.000,30.000,2616.12,3,3,2026-01-01,kg
+9,RECHAZADO,Fecha de vigencia faltante,,DHL Express,ZONA 2,10,20,kg,1514.24,2-4,,,,,,,,,,
+10,RECHAZADO,Fecha de vigencia faltante,,REDPACK,zona2,3000,5000,g,"311,04",5 días,,,,,,,,,,
+11,RECHAZADO,Días de entrega faltantes,,dhl,1,20,30,kg,"$1,677.00",,2026-01-01,,,,,,,,,
+12,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Conversión de gramos a kilogramos; Formato de fecha normalizado,REDPACK,Z3,3000,5000,g,379.08,6,1-ene-2026,Redpack,3,3.000,5.000,379.08,6,6,2026-01-01,kg
+13,CORREGIDO,,Nombre de paquetería normalizado; Conversión de gramos a kilogramos; Formato de precio normalizado,Federal Express,4,5000,10000,g,1341.36 MXN,4,2026-01-01,FedEx,4,5.000,10.000,1341.36,4,4,2026-01-01,kg
+14,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Unidad de peso inferida según el rango,Federal Express,zona2,20,30,,2246.40,2,2026-01-01,FedEx,2,20.000,30.000,2246.40,2,2,2026-01-01,kg
+15,RECHAZADO,Días de entrega faltantes,,Redpack,4,3,5,kg,"447,12",,1-ene-2026,,,,,,,,,
+16,RECHAZADO,El precio debe ser mayor a cero,,Estafeta  Mexicana,zona3,5,10,,-703.95,,2026-01-01,,,,,,,,,
+17,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Formato de unidad normalizado,Estafeta Mexicana,zona4,1,3,KG,365.33,6,2026-01-01,Estafeta,4,1.000,3.000,365.33,6,6,2026-01-01,kg
+18,RECHAZADO,Precio faltante,,DHL Express,zona3,1,3,,,3,01/01/2026,,,,,,,,,
+19,RECHAZADO,Fecha de vigencia faltante,,Fed Ex,Z4,3,5,kg,$869.40,4-6,,,,,,,,,,
+20,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Formato de unidad normalizado,FEDEX,Z1,1,3,KG,369.90,1-3,2026-01-01,FedEx,1,1.000,3.000,369.90,1,3,2026-01-01,kg
+21,RECHAZADO,Días de entrega faltantes,,FEDEX,3,1,3,,577.04,,01/01/2026,,,,,,,,,
+22,RECHAZADO,Zona inválida: zona 7,,FedEx,Zona 7,0,1,kg,240.00,1,2026-01-01,,,,,,,,,
+23,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Formato de unidad normalizado,REDPACK,ZONA 4,20,30,KG,2020.32,7-9,2026-01-01,Redpack,4,20.000,30.000,2020.32,7,9,2026-01-01,kg
+24,RECHAZADO,Precio faltante,,Red Pack,Zona 2,5,10,,,5,2026-01-01,,,,,,,,,
+25,RECHAZADO,Fecha de vigencia faltante,,dhl,2,5,10,KG,$881.92,2,,,,,,,,,,
+26,RECHAZADO,Fecha de vigencia faltante,,estafeta ,ZONA 4,3,5,kg,498.18,6,,,,,,,,,,
+27,RECHAZADO,Días de entrega faltantes,,DHL Express,ZONA 4,5,10,,"$1,267.76",,2026-01-01,,,,,,,,,
+28,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado,Estafeta  Mexicana,ZONA 1,1,3,kg,198.55,3,2026-01-01,Estafeta,1,1.000,3.000,198.55,3,3,2026-01-01,kg
+29,CORREGIDO,,Nombre de paquetería normalizado; Formato de días de entrega normalizado; Formato de fecha normalizado,Fed Ex,3,20,30,kg,2737.80,3 días,01/01/2026,FedEx,3,20.000,30.000,2737.80,3,3,2026-01-01,kg
+30,RECHAZADO,Días de entrega faltantes,,FedEx,Zona 1,0,1,kg,267.30,,01/01/2026,,,,,,,,,
+31,RECHAZADO,Precio faltante,,D.H.L.,Zona 4,1,3,KG,,4,,,,,,,,,,
+32,RECHAZADO,Días de entrega faltantes,,FedEx,Zona 1,0,1,kg,267.30,,01/01/2026,,,,,,,,,
+33,RECHAZADO,Días de entrega faltantes,,DHL ,ZONA 3,3,5,,689.52,,1-ene-2026,,,,,,,,,
+34,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Conversión de gramos a kilogramos; Formato de días de entrega normalizado,ESTAFETA,zona3,0,1000,g,197.11,5 días,2026-01-01,Estafeta,3,0.000,1.000,197.11,5,5,2026-01-01,kg
+35,RECHAZADO,Rango de peso inválido,,Estafeta,Z1,5,3,kg,260.00,3,2026-01-01,,,,,,,,,
+36,RECHAZADO,Fecha de vigencia faltante,,Estafeta,zona2,3,5,kg,346.56,4,,,,,,,,,,
+37,CORREGIDO,,Formato de zona normalizado; Formato de días de entrega normalizado,DHL,Z4,20,30,kg,3085.68,4 días,2026-01-01,DHL,4,20.000,30.000,3085.68,4,4,2026-01-01,kg
+38,CORREGIDO,,Formato de zona normalizado,Estafeta,Zona 1,10,20,kg,812.25,3,2026-01-01,Estafeta,1,10.000,20.000,812.25,3,3,2026-01-01,kg
+39,RECHAZADO,Días de entrega faltantes,,ESTAFETA,Zona 3,10,20,kg,1267.11,,01/01/2026,,,,,,,,,
+40,RECHAZADO,Rango de peso superpuesto con las filas [74],Formato de zona normalizado,DHL,Zona 2,3,6,kg,470.00,2,2026-01-01,DHL,2,3.000,6.000,470.00,2,2,2026-01-01,kg
+41,CORREGIDO,,Formato de zona normalizado; Unidad de peso inferida según el rango; Formato de fecha normalizado,FedEx,zona2,5,10,,933.12,2,01/01/2026,FedEx,2,5.000,10.000,933.12,2,2,2026-01-01,kg
+42,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Formato de unidad normalizado; Formato de fecha normalizado,estafeta ,Z2,5,10,KG,577.60,4,1-ene-2026,Estafeta,2,5.000,10.000,577.60,4,4,2026-01-01,kg
+43,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Formato de precio normalizado; Formato de fecha normalizado,REDPACK,Z1,0,1,kg,106.20 MXN,4,1-ene-2026,Redpack,1,0.000,1.000,106.20,4,4,2026-01-01,kg
+44,RECHAZADO,Precio faltante,,Fed Ex,Z1,20000,30000,g,,1,2026-01-01,,,,,,,,,
+45,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Formato de precio normalizado,dhl,Zona 1,5,10,kg,$689.00,1-3,2026-01-01,DHL,1,5.000,10.000,689.00,1,3,2026-01-01,kg
+46,RECHAZADO,Días de entrega faltantes,,FEDEX,Z3,0,1,KG,416.99,,1-ene-2026,,,,,,,,,
+47,RECHAZADO,Tarifa duplicada de la fila 12,Nombre de paquetería normalizado; Formato de zona normalizado; Conversión de gramos a kilogramos; Formato de fecha normalizado,REDPACK,Z3,3000,5000,g,379.08,6,1-ene-2026,Redpack,3,3.000,5.000,379.08,6,6,2026-01-01,kg
+48,RECHAZADO,Fecha de vigencia faltante,,Fedex,Z2,0,1,KG,"342,14",2 días,,,,,,,,,,
+49,CORREGIDO,,Unidad de peso inferida según el rango; Formato de precio normalizado,DHL,4,3,5,,$813.28,4,2026-01-01,DHL,4,3.000,5.000,813.28,4,4,2026-01-01,kg
+50,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Unidad de peso inferida según el rango; Formato de fecha normalizado,estafeta ,ZONA 3,1,3,,309.74,5-7,01/01/2026,Estafeta,3,1.000,3.000,309.74,5,7,2026-01-01,kg
+51,CORREGIDO,,Nombre de paquetería normalizado; Unidad de peso inferida según el rango; Formato de días de entrega normalizado,REDPACK,3,5,10,,645.84,6 días,2026-01-01,Redpack,3,5.000,10.000,645.84,6,6,2026-01-01,kg
+52,RECHAZADO,Fecha de vigencia faltante,,Redpack,ZONA 4,0,1,kg,195.41,7,,,,,,,,,,
+53,RECHAZADO,"Precio atípico: $217,672.00. Precio de referencia: $1,181.18",Nombre de paquetería normalizado; Formato de zona normalizado; Formato de unidad normalizado; Formato de fecha normalizado,D.H.L.,Zona 4,10,20,KG,217672.00,4-6,01/01/2026,DHL,4,10.000,20.000,217672.00,4,6,2026-01-01,kg
+54,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Unidad de peso inferida según el rango; Formato de precio normalizado,Federal Express,ZONA 4,0,1,,"491,83",4-6,2026-01-01,FedEx,4,0.000,1.000,491.83,4,6,2026-01-01,kg
+55,RECHAZADO,Precio faltante,,FEDEX,Zona 3,3,5,kg,,,01/01/2026,,,,,,,,,
+56,RECHAZADO,Fecha de vigencia faltante,,DHL,ZONA 1,1,3,kg,34320.00,1,,,,,,,,,,
+57,RECHAZADO,Precio faltante,,Fedex,Z2,1,3,kg,,2,01/01/2026,,,,,,,,,
+58,RECHAZADO,Fecha de vigencia faltante,,Fed Ex,Z4,3,5,kg,$869.40,4-6,,,,,,,,,,
+59,RECHAZADO,Días de entrega faltantes,,Redpack,zona4,1,3,KG,321.26,,2026-01-01,,,,,,,,,
+60,CORREGIDO,,Formato de zona normalizado; Formato de días de entrega normalizado; Formato de fecha normalizado,Redpack,zona3,1,3,kg,272.38,6 días,01/01/2026,Redpack,3,1.000,3.000,272.38,6,6,2026-01-01,kg
+61,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Unidad de peso inferida según el rango; Formato de precio normalizado,Fedex,zona1,5,10,,729,1,2026-01-01,FedEx,1,5.000,10.000,729.00,1,1,2026-01-01,kg
+62,RECHAZADO,Fecha de vigencia faltante,,Redpack,zona1,10,20,kg,"756,00",4-6,,,,,,,,,,
+63,RECHAZADO,"Precio atípico: $10.40. Precio de referencia: $1,181.18",Nombre de paquetería normalizado; Formato de zona normalizado; Conversión de gramos a kilogramos,Estafeta  Mexicana,Zona 2,10000,20000,g,10.40,4,2026-01-01,Estafeta,2,10.000,20.000,10.40,4,4,2026-01-01,kg
+64,RECHAZADO,Días de entrega faltantes,,REDPACK,zona1,5,10,,414.00,,1-ene-2026,,,,,,,,,
+65,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Unidad de peso inferida según el rango; Formato de precio normalizado; Formato de días de entrega normalizado; Formato de fecha normalizado,Fedex,zona4,1,3,,$680.62,4 días,1-ene-2026,FedEx,4,1.000,3.000,680.62,4,4,2026-01-01,kg
+66,CORREGIDO,,Nombre de paquetería normalizado; Unidad de peso inferida según el rango; Formato de días de entrega normalizado,REDPACK,3,5,10,,691.05,6 días,2026-03-01,Redpack,3,5.000,10.000,691.05,6,6,2026-03-01,kg
+67,RECHAZADO,Fecha de vigencia faltante,,DHL,Zona 1,0,1,kg,244.40,1,,,,,,,,,,
+68,CORREGIDO,,Nombre de paquetería normalizado; Formato de unidad normalizado; Formato de días de entrega normalizado; Formato de fecha normalizado,DHL ,4,0,1,KG,449.70,4 días,01/01/2026,DHL,4,0.000,1.000,449.70,4,4,2026-01-01,kg
+69,CORREGIDO,,Nombre de paquetería normalizado; Formato de fecha normalizado,REDPACK,2,0,1,kg,135.94,5,1-ene-2026,Redpack,2,0.000,1.000,135.94,5,5,2026-01-01,kg
+70,RECHAZADO,Fecha de vigencia faltante,,Estafeta,ZONA 1,20,30,,117325.00,3,,,,,,,,,,
+71,RECHAZADO,Días de entrega faltantes,,Red Pack,zona3,0,1,,165.67,,,,,,,,,,,
+72,RECHAZADO,Días de entrega faltantes,,Redpack,zona1,3,5,,$243.00,,,,,,,,,,,
+73,CORREGIDO,,Formato de zona normalizado; Unidad de peso inferida según el rango; Formato de días de entrega normalizado; Formato de fecha normalizado,FedEx,zona4,20,30,,3229.20,4 días,1-ene-2026,FedEx,4,20.000,30.000,3229.20,4,4,2026-01-01,kg
+74,RECHAZADO,Rango de peso superpuesto con las filas [40],Nombre de paquetería normalizado; Formato de zona normalizado; Unidad de peso inferida según el rango; Formato de precio normalizado; Formato de fecha normalizado,DHL Express,Zona 2,3,5,,$565.76,2-4,01/01/2026,DHL,2,3.000,5.000,565.76,2,4,2026-01-01,kg
+75,CORREGIDO,,Nombre de paquetería normalizado; Unidad de peso inferida según el rango; Formato de fecha normalizado,estafeta ,1,3,5,,270.75,3,01/01/2026,Estafeta,1,3.000,5.000,270.75,3,3,2026-01-01,kg
+76,RECHAZADO,Días de entrega faltantes,,Redpack,Z1,1,3,,174.60,,01/01/2026,,,,,,,,,
+77,CORREGIDO,,Formato de zona normalizado; Unidad de peso inferida según el rango; Formato de precio normalizado; Formato de días de entrega normalizado; Formato de fecha normalizado,DHL,Z3,10,20,,"$1,845.48",3 días,1-ene-2026,DHL,3,10.000,20.000,1845.48,3,3,2026-01-01,kg
+78,CORREGIDO,,Formato de zona normalizado; Unidad de peso inferida según el rango,Estafeta,zona2,1,3,,254.14,4,2026-01-01,Estafeta,2,1.000,3.000,254.14,4,4,2026-01-01,kg
+79,CORREGIDO,,Nombre de paquetería normalizado; Formato de precio normalizado; Formato de fecha normalizado,Estafeta  Mexicana,4,0,1,kg,$232.48,6-8,01/01/2026,Estafeta,4,0.000,1.000,232.48,6,8,2026-01-01,kg
+80,RECHAZADO,Fecha de vigencia faltante,,D.H.L.,Zona 2,0,1,,"312,83",2-4,,,,,,,,,,
+81,RECHAZADO,Fecha de vigencia faltante,,DHL ,Zona 1,3,5,,442,1 días,,,,,,,,,,
+82,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Formato de precio normalizado,REDPACK,Z1,20,30,kg,"$1,098.00",4,2026-01-01,Redpack,1,20.000,30.000,1098.00,4,4,2026-01-01,kg
+83,RECHAZADO,Días de entrega faltantes,,REDPACK,zona2,10,20,,9.68,,,,,,,,,,,
+84,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Conversión de gramos a kilogramos; Formato de precio normalizado,REDPACK,Z4,5000,10000,g,$761.76,7,2026-01-01,Redpack,4,5.000,10.000,761.76,7,7,2026-01-01,kg
+85,RECHAZADO,Días de entrega faltantes,,Redpack,4,3,5,kg,478.42,,2026-03-01,,,,,,,,,
+86,CORREGIDO,,Nombre de paquetería normalizado,DHL Express,2,20,30,kg,2146.56,2,2026-01-01,DHL,2,20.000,30.000,2146.56,2,2,2026-01-01,kg
+87,RECHAZADO,Precio faltante,,FedEx,Z2,10,20,KG,,2-4,2026-01-01,,,,,,,,,
+88,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado,dhl,Z3,5,10,kg,1074.84,3,2026-01-01,DHL,3,5.000,10.000,1074.84,3,3,2026-01-01,kg
+89,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Unidad de peso inferida según el rango; Formato de precio normalizado,Estafeta  Mexicana,Z1,0,1,,$126.35,3,2026-01-01,Estafeta,1,0.000,1.000,126.35,3,3,2026-01-01,kg
+90,RECHAZADO,Paquetería desconocida: paquetería rayo,,Paquetería Rayo,Zona 1,0,1,kg,99.00,2,2026-01-01,,,,,,,,,
+91,CORREGIDO,,Formato de zona normalizado,FedEx,zona1,3,5,kg,472.50,1,2026-01-01,FedEx,1,3.000,5.000,472.50,1,1,2026-01-01,kg
+92,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Unidad de peso inferida según el rango,DHL Express,Zona 2,1000,3000,,439.30,2-4,2026-01-01,DHL,2,1.000,3.000,439.30,2,4,2026-01-01,kg
+93,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Formato de precio normalizado,Estafeta Mexicana,Z4,5,10,kg,"830,30",6-8,2026-01-01,Estafeta,4,5.000,10.000,830.30,6,8,2026-01-01,kg
+94,CORREGIDO,,Formato de zona normalizado; Unidad de peso inferida según el rango; Formato de días de entrega normalizado,Redpack,zona2,20,30,,1405.44,5 días,2026-01-01,Redpack,2,20.000,30.000,1405.44,5,5,2026-01-01,kg
+95,RECHAZADO,Fecha de vigencia faltante,,FedEx,zona3,10,20,kg,1937.52,3,,,,,,,,,,
+96,RECHAZADO,Días de entrega faltantes,,Red Pack,zona3,0,1,,177.27,,2026-03-01,,,,,,,,,
+97,CORREGIDO,,Formato de zona normalizado; Conversión de gramos a kilogramos; Formato de fecha normalizado,Redpack,zona3,10000,20000,g,1179.36,6-8,01/01/2026,Redpack,3,10.000,20.000,1179.36,6,8,2026-01-01,kg
+98,RECHAZADO,Días de entrega faltantes,,D.H.L.,3,0,1000,g,381.26,,2026-01-01,,,,,,,,,
+99,RECHAZADO,Precio faltante,,ESTAFETA,zona4,10,20,KG,,,2026-01-01,,,,,,,,,
+100,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Unidad de peso inferida según el rango; Formato de precio normalizado,Estafeta  Mexicana,zona2,0,1,,"161,73",4,2026-01-01,Estafeta,2,0.000,1.000,161.73,4,4,2026-01-01,kg
+101,RECHAZADO,Tarifa duplicada de la fila 13,Nombre de paquetería normalizado; Conversión de gramos a kilogramos; Formato de precio normalizado,Federal Express,4,5000,10000,g,1341.36 MXN,4,2026-01-01,FedEx,4,5.000,10.000,1341.36,4,4,2026-01-01,kg
+102,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Formato de fecha normalizado,FEDEX,zona2,3,5,kg,604.80,2,1-ene-2026,FedEx,2,3.000,5.000,604.80,2,2,2026-01-01,kg
+103,RECHAZADO,Días de entrega faltantes,,Estafeta,1,5000,10000,,$451.25,,01/01/2026,,,,,,,,,
+104,CORREGIDO,,Nombre de paquetería normalizado,Estafeta  Mexicana,4,20,30,kg,2158.78,6,2026-01-01,Estafeta,4,20.000,30.000,2158.78,6,6,2026-01-01,kg
+105,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Formato de precio normalizado; Formato de fecha normalizado,Red Pack,Zona 3,20,30,kg,"1712,88",6,01/01/2026,Redpack,3,20.000,30.000,1712.88,6,6,2026-01-01,kg
+106,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Formato de unidad normalizado; Formato de días de entrega normalizado,DHL Express,Z1,10,20,KG,1183.00,1 días,2026-01-01,DHL,1,10.000,20.000,1183.00,1,1,2026-01-01,kg
+107,CORREGIDO,,Nombre de paquetería normalizado; Formato de zona normalizado; Unidad de peso inferida según el rango; Formato de días de entrega normalizado,ESTAFETA,Z2,20,30,,1501.76,4 días,2026-01-01,Estafeta,2,20.000,30.000,1501.76,4,4,2026-01-01,kg
+108,RECHAZADO,Días de entrega faltantes,,Fedex,ZONA 1,10000,20000,g,1242.00,,01/01/2026,,,,,,,,,
+109,RECHAZADO,Fecha de vigencia faltante,,Red Pack,Z2,1,3,kg,223.49,5-7,,,,,,,,,,
